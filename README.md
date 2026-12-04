@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/c87c8d46-f079-4cee-a2e1-7d31727c1a74?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # SnakePad
 A little macro-pad in a snake shape 👀👀👀👀🐍
 ## The Schematic:
